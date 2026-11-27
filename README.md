@@ -1,5 +1,5 @@
-# Dholera Ethiq Work Base
+# Entique Realty Work Base
 
-Base workspace for Dholera Ethiq work.
+Base workspace for Entique Realty work.
 
-This repo is a starter scaffold and will be modified as the project takes shape.
+Renamed by Vaibhav from `dholera-ethiq-work-base` to `entique-realty-work-base`.
