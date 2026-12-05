@@ -18,6 +18,54 @@ If you cannot explain how your change improves at least one of those layers (and
 
 ---
 
+## Sync with remote before you resume (primary · mandatory)
+
+If you are starting work after a break of about **1 hour or more** (including a new day, a new session, or returning after lunch / another task), you **must** sync with remote **before** editing, committing, or asking an agent to code.
+
+**Do this first, every time you resume:**
+
+```bash
+git fetch --all --prune
+git status
+git pull --ff-only
+```
+
+- If `--ff-only` fails, stop. Resolve divergence with the human before writing code. Do not force-push.
+- If the repo has a second remote (for example `gaia` + `origin`), fetch/pull the branch you will work on from the remote that is source of truth for that branch.
+- Agents: if the session is clearly a resume after idle time, or the user is starting fresh after hours away, run the sync yourself (or insist the human does) before any file edits.
+- Skipping pull “because I only have a small change” is out of process.
+
+This rule sits above feature work. Stale local trees cause overwrite fights and bad deploys.
+
+---
+
+## Domains inventory + GoDaddy MCP (required)
+
+This repo’s root `DOMAINS.md` tracks **remaining domains**: not Ethique, not Dholera (pottery, retreats, cafe, and other brands). Ethique: `ethique-web-studio/DOMAINS.md`. Dholera: `swan-engine/DOMAINS.md`.
+
+- **Read `DOMAINS.md` before** domain work for brands tracked here.
+- **Update `DOMAINS.md` in the same change** when you buy, park, point, redirect, drop, or reassign a domain that belongs in this file.
+- **Use GoDaddy MCP** at `https://mcp.godaddy.com` (Cursor MCP server name `godaddy`) to check availability, suggest names, list owned domains, and read domain details. Public discovery works anonymously. Sign in when a tool needs account data or write permission.
+- **Never invent ownership.** If MCP and `DOMAINS.md` disagree, trust MCP + the human, then fix the file.
+- **Confirm before purchase, mailbox provisioning, or other write actions.** Cart / checkout can charge money.
+- DNS edits and deep domain management may still need the GoDaddy agent skill / console (`gddy`); MCP covers discovery and account domain tools as documented by GoDaddy.
+
+Setup (once per machine):
+
+```bash
+npx add-mcp https://mcp.godaddy.com --name godaddy
+```
+
+Or in `~/.cursor/mcp.json`:
+
+```json
+"godaddy": { "url": "https://mcp.godaddy.com" }
+```
+
+Then reconnect / authenticate the GoDaddy MCP in Cursor when protected tools are needed.
+
+---
+
 ## Think twice gate (required before coding)
 
 Before implementing, answer these out loud (or in the PR / session notes):
