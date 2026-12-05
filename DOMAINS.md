@@ -1,6 +1,6 @@
 # Domains inventory (other brands)
 
-Domains that are **not** Ethique and **not** Dholera. Ethique: `ethique-web-studio/DOMAINS.md`. Dholera: `swan-engine/DOMAINS.md`.
+Domains that are **not** Ethique and **not** Dholera. Ethique: `ethique-web-studio/DOMAINS.md`. Funnels (`ethiquegroup.com`): `dholera-funnels/DOMAINS.md`. Dholera: `swan-engine/DOMAINS.md`.
 
 Synced from GoDaddy MCP on 2026-12-05.
 

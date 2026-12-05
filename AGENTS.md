@@ -75,8 +75,30 @@ Before implementing, answer these out loud (or in the PR / session notes):
 3. **What could go wrong?** Regressions, SEO, a11y, performance, brand, deploy author, secrets.
 4. **What will we leave better?** Code quality, tests, docs, skill notes, AGENTS.md, checklists.
 5. **Is this the smallest professional change?** Prefer focused diffs over drive-by rewrites.
+6. **What is the conversion job?** Name it in five words. Does the first screen advance it? (See `CONVERSION.md`.)
 
 If you skip this gate, you are out of process.
+
+---
+
+---
+
+## Conversion optimisation (required)
+
+Visitor-facing and user-facing UI must be built to **convert** (or, for internal tools, to complete the next useful action), not only to look premium.
+
+**Read and follow `CONVERSION.md` in this repo** before shipping page, section, funnel, or CTA work.
+
+Hard rules:
+
+- Name the **one conversion job** in five words before designing or writing.
+- First screen: brand/offer + value (facts / possibilities) + primary CTA that does the real job.
+- Order: value → balanced curiosity → ask. No fake scarcity or return promises.
+- Relevant images only. No chapter chrome (`01 · Opening`). No designer slang as marketing copy.
+- Mobile: headline + value + primary CTA must work without hunting.
+- If aesthetics and conversion conflict, **conversion and ethics win**.
+
+When rewriting a weak page, run the critique checklist in `CONVERSION.md` and fix block-level issues first.
 
 ---
 
